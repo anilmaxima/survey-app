@@ -63,7 +63,7 @@ export default function SurveyForm({
                         <select value = {answers[q.key]}
                         onChange = {(e) =>setAnswers({...answers,[q.key]:e.target.value})}
                         className="border px-3 py-2 rounded w-full">
-                            <option value = "">Select{q.title.toLowerCase()}</option>
+                            <option value = "">Select one from the options</option>
                             {q.key ==='gender' && [
                                 <option key = "male" value="male">Male</option>,
                                 <option key = "female" value="female">Female</option>,
@@ -101,7 +101,6 @@ export default function SurveyForm({
                         value={answers[q.key] ||''}
                         onChange={(e) => setAnswers({...answers,[q.key]: e.target.value})}
                         className = "border px-3 py-2 rounded w-full"
-                        placeholder = {'Enter ${q.title.toLowerCase()}'}
                         />
                      )
                     }
